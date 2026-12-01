@@ -183,7 +183,7 @@ export function App() {
           <h1 id="title" className={styles.title}>
             System One <em className={styles.fast}>decides</em>.<br />System Two <em className={styles.slow}>answers</em>.
           </h1>
-          <p className={styles.lead}>Two live demos of System Duo by vLLM Semantic Router. Paste your free key and open one.</p>
+          <p className={styles.lead}>Five live demos of System Duo by vLLM Semantic Router. Paste your free key and open one.</p>
 
           {/* API KEY: checked here (format) and through a demo backend (live), kept for this tab, handed to a demo in the URL fragment. */}
           <section className={styles.keySection} aria-label="API key">

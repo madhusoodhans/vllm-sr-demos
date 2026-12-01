@@ -7,11 +7,13 @@
 .card[data-tone="green"] { --tone: oklch(55% .13 160); }
 .card[data-tone="amber"] { --tone: oklch(62% .14 70); }
 .card[data-tone="violet"] { --tone: oklch(55% .17 295); }
+.card[data-tone="rose"] { --tone: oklch(57% .18 18); }
 :global([data-theme="dark"]) .card { --tint: color-mix(in oklab, var(--tone) 18%, var(--surface-muted)); --paper: oklch(93% .005 90); }
 :global([data-theme="dark"]) .card[data-tone="blue"] { --tone: oklch(72% .13 255); }
 :global([data-theme="dark"]) .card[data-tone="green"] { --tone: oklch(74% .12 160); }
 :global([data-theme="dark"]) .card[data-tone="amber"] { --tone: oklch(78% .13 70); }
 :global([data-theme="dark"]) .card[data-tone="violet"] { --tone: oklch(72% .14 295); }
+:global([data-theme="dark"]) .card[data-tone="rose"] { --tone: oklch(74% .13 18); }
 :global([data-theme="dark"]) .card { --tint-on-ink: oklch(20% .02 262); }
 @media (hover: hover) and (pointer: fine) { .card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-resting); } }
 
