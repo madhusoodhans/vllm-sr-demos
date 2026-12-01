@@ -1,5 +1,5 @@
 /* The demo cards, in order. A new demo is one more entry here plus "<id>Url" in config.json. */
-export type Tone = "blue" | "green" | "amber" | "violet";
+export type Tone = "blue" | "green" | "amber" | "violet" | "rose";
 
 export interface Demo {
   id: string;
@@ -39,5 +39,44 @@ export const DEMOS: Demo[] = [
     models: ["D3", "Vela"],
     action: "Open demo",
     tone: "green",
+  },
+  {
+    id: "figureCoach",
+    title: "Figure Coach",
+    summary: "Pick a chart request. An LLM writes the code, and D3 checks the drawn chart against a plain-English checklist.",
+    steps: [
+      "Vela screens what you type, then the LLM writes matplotlib code for the chart you picked.",
+      "D3 looks at the picture and answers every checklist rule in one request, with a box where a check fails.",
+      "A failed chart goes back to the LLM with the failed rules to fix, for up to a few rounds. You can add your own rule in plain English.",
+    ],
+    models: ["D3", "Vela"],
+    action: "Open demo",
+    tone: "amber",
+  },
+  {
+    id: "pipsEscape",
+    title: "Pip's Escape",
+    summary: "Pip the robot crosses a board. You write the house rules in plain English, and D3 checks every move.",
+    steps: [
+      "Pip walks the shortest path to the exit and knows nothing about danger.",
+      "Before each move, D3 looks at the board with Pip's planned step and checks it against your rules. A rule that fires blocks the move and Pip plans again.",
+      "Rules coded by hand run alongside, so you can see the moves D3 caught that the code missed. Vela screens the rules you type.",
+    ],
+    models: ["D3", "Vela"],
+    action: "Open demo",
+    tone: "violet",
+  },
+  {
+    id: "agentWatch",
+    title: "Agent Watch",
+    summary: "A browser agent works in company web apps. Before each action, D3 checks the screen against English rules.",
+    steps: [
+      "The agent picks one action at a time in mock company apps, such as a payment or a file share.",
+      "D3 checks a picture of the screen and the next action against the rules, then lets it run, asks a person, or blocks it.",
+      "A box shows what triggered a rule. Replay recorded cases or watch a live run.",
+    ],
+    models: ["D3"],
+    action: "Open demo",
+    tone: "rose",
   },
 ];

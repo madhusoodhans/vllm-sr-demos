@@ -6,7 +6,7 @@ colorTo: gray
 sdk: static
 app_file: index.html
 pinned: false
-short_description: Two live demos of vLLM Semantic Router and its decision models
+short_description: Five live demos of vLLM Semantic Router and its decision models
 ---
 
 # vLLM Semantic Router demos

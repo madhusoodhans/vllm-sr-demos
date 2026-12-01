@@ -20,6 +20,27 @@
 .agent { justify-self: start; border-bottom-left-radius: 4px; background: var(--chip); color: var(--foreground); }
 .decision { justify-self: center; display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border: 1px dashed var(--tint-ink); border-radius: var(--radius-pill); color: var(--tint-ink); font-size: 11px; }
 
+/* Figure Coach: a small chart with a box on the failed part, next to two checks. */
+.figScene, .watchScene { display: flex; align-items: center; gap: var(--space-5); }
+.chart { position: relative; width: 104px; height: 78px; padding: 10px 10px 8px; border-radius: 6px; background: var(--paper); box-shadow: var(--shadow-resting); }
+.bars { display: flex; align-items: flex-end; justify-content: space-between; height: 100%; border-bottom: 2px solid var(--paper-ink); }
+.bar { width: 14px; border-radius: 2px 2px 0 0; background: var(--tint-ink); }
+.flagBox { position: absolute; left: 4px; right: 4px; bottom: 0; height: 12px; border: 1.5px dashed var(--danger); border-radius: 3px; }
+.checks li.failed svg { color: var(--danger); }
+.checks li.ask svg { color: var(--warning); }
+
+/* Pip's Escape: a small board with Pip, and a hazard tile it will not step on. */
+.board { display: grid; grid-template-columns: repeat(5, 34px); gap: 4px; }
+.cell { display: grid; place-items: center; height: 34px; border-radius: 6px; background: var(--chip); box-shadow: var(--shadow-resting); color: var(--tint-on-ink); }
+.pip { background: var(--tint-ink); }
+.hot { background: color-mix(in oklab, var(--danger) 22%, var(--chip)); outline: 1.5px dashed var(--danger); outline-offset: -3px; }
+
+/* Agent Watch: a mock screen with the target button outlined. */
+.screen { display: grid; gap: 7px; width: 112px; padding: 8px 10px 12px; border-radius: 6px; background: var(--paper); box-shadow: var(--shadow-resting); }
+.screenBar { height: 5px; border-radius: 3px; background: var(--paper-line); }
+.screenLine { width: 70%; height: 4px; border-radius: 2px; background: var(--paper-ink); }
+.screenBtn { justify-self: start; width: 54px; height: 16px; margin-top: 4px; border-radius: 4px; background: var(--tint-ink); outline: 2px solid var(--danger); outline-offset: 2px; }
+
 /* Hover: checks and messages step in once, in order. */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   :global(article):hover .checks li, :global(article):hover .chatScene > * { animation: settle var(--duration-considered) var(--ease-enter) both; }
